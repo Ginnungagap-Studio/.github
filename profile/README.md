@@ -4,4 +4,4 @@
 
 <h1 align="center">Ginnungagap Studio</h1>
 
-<p align="center">Studio di programmazione. Dal vuoto, il codice.</p>
+<p align="center">Studio indipendente di videogiochi. Dal vuoto, nuovi mondi.</p>
